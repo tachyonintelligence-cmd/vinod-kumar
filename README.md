@@ -1,2 +1,5 @@
-# vinod-kumar
-Digital visiting card — Vinod Kumar [cb:c1b30968-9a04-4289-9617-1fd319312246]
+# Vinod Kumar — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/vinod-kumar/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
